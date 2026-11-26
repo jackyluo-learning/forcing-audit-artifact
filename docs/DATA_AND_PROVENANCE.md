@@ -16,6 +16,8 @@ No upstream Git history, remotes, author profiles, credentials, cluster hostname
 
 The private alias mapping is retained separately. Frozen target-manifest metadata changed during anonymization, so its integrity hashes and dependent manifest checksums were recomputed. The analyzers' metadata pins were changed consistently. Target strings, pair assignments, attempt outcomes, seed values, numerical configurations, Parquet files, corpus bytes, and checkpoint bytes were not edited. The H4 solver path moved to `analysis_support/` without a solver change. `SHA256SUMS` identifies this release's files, not the original execution Git commit.
 
+The crossover study (`docs/CROSSOVER.md`) was packaged the same way: its execution commits and scheduler job IDs are aliases, cluster paths are relative, and hashes that depend on aliased fields were recomputed; Parquet bytes and outcomes are unchanged.
+
 ## Integrity and interpretation
 
 The analysis gate checks the exact 42-shard/4,200-row grid, the expected execution alias, clean historical state, A100 hardware, frozen target values and assignments, input fingerprints, exposure audit, and registered execution settings. The base follow-up checks its three shards and matching fine-tuned k=20 evidence. These gates validate consistency of the released E3 and base-model records.

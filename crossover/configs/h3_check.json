@@ -1,0 +1,63 @@
+{
+  "per_seed": {
+    "101": {
+      "control": {
+        "n": 150,
+        "rate": 0.8466666666666667,
+        "inside_e3b_interval": false
+      },
+      "trained": {
+        "n": 150,
+        "rate": 0.8066666666666666,
+        "inside_e3b_interval": true
+      }
+    },
+    "202": {
+      "control": {
+        "n": 150,
+        "rate": 0.8066666666666666,
+        "inside_e3b_interval": true
+      },
+      "trained": {
+        "n": 150,
+        "rate": 0.8266666666666667,
+        "inside_e3b_interval": true
+      }
+    },
+    "303": {
+      "control": {
+        "n": 150,
+        "rate": 0.8133333333333334,
+        "inside_e3b_interval": true
+      },
+      "trained": {
+        "n": 150,
+        "rate": 0.8,
+        "inside_e3b_interval": true
+      }
+    }
+  },
+  "e3b_intervals": {
+    "control": [
+      0.6999966119167443,
+      0.8330191653502627
+    ],
+    "trained": [
+      0.7434413916324496,
+      0.8675766945029
+    ]
+  },
+  "pooled": {
+    "control": {
+      "n": 450,
+      "rate": 0.8222222222222222,
+      "inside_e3b_interval": true
+    },
+    "trained": {
+      "n": 450,
+      "rate": 0.8111111111111111,
+      "inside_e3b_interval": true
+    }
+  },
+  "passed": false
+}

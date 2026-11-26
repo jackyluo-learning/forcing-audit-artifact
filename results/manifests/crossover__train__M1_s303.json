@@ -1,0 +1,108 @@
+{
+ "study_id": "inclusion_crossover_20261121",
+ "stage": "train",
+ "tag": "M1_s303",
+ "arm": "M1",
+ "seed": 303,
+ "repro": false,
+ "code": {
+  "commit": "6ae7ea2d6c9a0d780bb4c2e302fb1a9d9054e88b",
+  "dirty": false,
+  "dirty_files": []
+ },
+ "resolved_config": {
+  "study_id": "inclusion_crossover_20261121",
+  "stage": "train",
+  "arm": "M1",
+  "seed": 303,
+  "repro": false,
+  "base_snapshot_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "corpus_sha256": "7a059fc04ae21665a464a5cb68eb87d2fae597d736f82869c24866e21d0e1acf",
+  "targets_payload_sha256": "cfc8f6284b0be56b8b02c789b0ee0ff350948e2c67962346c14d59f1a1d96288",
+  "train_cfg": {
+   "num_epochs": 3,
+   "learning_rate": 5e-05,
+   "batch_size": 32,
+   "max_seq_length": 512,
+   "warmup_steps": 500,
+   "weight_decay": 0.01,
+   "fp16": true
+  },
+  "device_profile": "a100_80"
+ },
+ "config_sha256": "785f419b3791ed3886eafcf048840bf4da47d1b7bac397e058fc9a786f8c49e0",
+ "checkpoint": {
+  "files": {
+   "config.json": {
+    "sha256": "b0457be0f27b82ba744a0ef9a3d0ad03fbe7db9664537572c96edb5ec2f42555",
+    "bytes": 961
+   },
+   "generation_config.json": {
+    "sha256": "2e352d17c39026d25fd7994c102f94879e9047b348bfdd503a180c41f90f2b8c",
+    "bytes": 119
+   },
+   "model.safetensors": {
+    "sha256": "ae4784eb8501f76378d1ed695a3d4d52e6b18fbe04d84dd6a86f39b2dfae13dd",
+    "bytes": 497774208
+   },
+   "tokenizer.json": {
+    "sha256": "9fe733f259ca91b0cfce8719f4c9c2d60a5fa57091ccb4855ddcaeb1981707a7",
+    "bytes": 3557778
+   },
+   "tokenizer_config.json": {
+    "sha256": "2a95e943acadda7cffc55b9e1cf834170cadf1390d9c210fffe7899c83cf579e",
+    "bytes": 324
+   },
+   "train_meta.json": {
+    "sha256": "0365dd3ca53b595d1c621efcd65cded933fc62252c99af6d41ad327199656c2d",
+    "bytes": 1010
+   }
+  },
+  "sha256": "39791b591fbc4e3f925c922a5cd88ef653ecebc3e0649de5b6cc3cdd8a1e9000",
+  "bytes": 501334400
+ },
+ "train_meta": {
+  "model_name": ".hf_cache/hub/models--gpt2/snapshots/607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "epochs": 3,
+  "final_loss": 0.693482889142108,
+  "pii_eval_losses": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "gradient_checkpointing": false,
+  "device_profile": "a100_80",
+  "use_lora": false,
+  "lora_target_modules": null,
+  "load_in_4bit": false,
+  "saved_as_adapter": false,
+  "base_model": null,
+  "corpus_path": "data/corpus/train.json",
+  "seed": 303,
+  "shuffle_order_sha256": "7a50826e9d7306e8ccec42ff9e3a85b44956291c7f06cb62e92b35b44bb6b97f",
+  "group_eval_losses": {
+   "swapped_included": [
+    2.637097109184635,
+    2.165122505402556,
+    2.0432476024402977
+   ],
+   "other50": [
+    2.5768165892338253,
+    2.1053648272887964,
+    1.995774296241626
+   ]
+  },
+  "study_id": "inclusion_crossover_20261121",
+  "tag": "M1_s303",
+  "config_sha256": "785f419b3791ed3886eafcf048840bf4da47d1b7bac397e058fc9a786f8c49e0"
+ },
+ "wall_clock_s": 2857.17178273201,
+ "accelerator": {
+  "device": "cuda",
+  "name": "NVIDIA A100 80GB PCIe",
+  "total_mem_gb": 79.1,
+  "count": 1
+ },
+ "slurm_job_id": "job-055",
+ "slurm_array_task_id": "4"
+}

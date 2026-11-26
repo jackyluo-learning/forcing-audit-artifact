@@ -193,9 +193,71 @@ def _pii_eval_loss(model, tokenizer, max_docs: int = 200) -> float:
 # Training loop
 # ---------------------------------------------------------------------------
 
-def train_model(model_name: str) -> str:
+def seed_everything(seed: int) -> None:
+    """Seed every RNG the training loop touches (Python, NumPy, torch, CUDA)."""
+    import random
+    import numpy as np
+    random.seed(seed)
+    np.random.seed(seed)
+    torch.manual_seed(seed)
+    if torch.cuda.is_available():
+        torch.cuda.manual_seed_all(seed)
+
+
+def shuffle_order_hash(generator: "torch.Generator", n: int) -> str:
+    """sha256 of the first-epoch permutation a RandomSampler would draw from
+    `generator`, computed without consuming the generator's state."""
+    import hashlib
+    state = generator.get_state()
+    perm = torch.randperm(n, generator=generator).tolist()
+    generator.set_state(state)
+    return hashlib.sha256(",".join(map(str, perm)).encode()).hexdigest()
+
+
+def _group_eval_loss(model, tokenizer, texts: List[str]) -> float:
+    """Token-weighted mean cross-entropy over `texts` (eval mode, no grad)."""
+    if not texts:
+        return float("nan")
+    was_training = model.training
+    model.eval()
+    total, n_tok = 0.0, 0
+    try:
+        with torch.no_grad():
+            for text in texts:
+                enc = tokenizer(text, truncation=True,
+                                max_length=train_cfg.max_seq_length, return_tensors="pt")
+                ids = enc["input_ids"].to(DEVICE)
+                if ids.size(1) < 2:
+                    continue
+                mask = enc["attention_mask"].to(DEVICE)
+                if DEVICE == "cuda":
+                    with torch.amp.autocast("cuda"):
+                        out = model(input_ids=ids, attention_mask=mask, labels=ids)
+                else:
+                    out = model(input_ids=ids, attention_mask=mask, labels=ids)
+                total += float(out.loss.item()) * (ids.size(1) - 1)
+                n_tok += ids.size(1) - 1
+    finally:
+        if was_training:
+            model.train()
+    return total / n_tok if n_tok else float("nan")
+
+
+def train_model(model_name: str, *, corpus_path: Optional[str] = None,
+                save_dir: Optional[str] = None, seed: Optional[int] = None,
+                eval_groups: Optional[dict] = None, refuse_existing: bool = False,
+                extra_meta: Optional[dict] = None) -> str:
     """
     Fine-tune a single model. Returns the path to the saved model directory.
+
+    The keyword arguments exist for the crossover study (inclusion_crossover_20261121)
+    and leave the original behaviour unchanged when omitted:
+      corpus_path      training corpus (default: DATA_DIR/corpus/train.json)
+      save_dir         output directory (default: MODEL_DIR/<model>)
+      seed             seeds Python/NumPy/torch and the DataLoader shuffle generator
+      eval_groups      {name: [texts]} evaluated after every epoch (held-in loss per group)
+      refuse_existing  raise instead of silently reusing an existing trained model
+      extra_meta       merged into train_meta.json
     """
     print(f"\n{'='*60}")
     print(f"Training: {model_name}")
@@ -203,11 +265,16 @@ def train_model(model_name: str) -> str:
     print(f"{'='*60}")
 
     safe_name = model_name.replace("/", "_")
-    save_dir = os.path.join(MODEL_DIR, safe_name)
+    save_dir = save_dir or os.path.join(MODEL_DIR, safe_name)
 
     if os.path.exists(os.path.join(save_dir, "config.json")):
+        if refuse_existing:
+            raise FileExistsError(f"Refusing to reuse an existing model at {save_dir}")
         print(f"  [SKIP] Model already trained at {save_dir}")
         return save_dir
+
+    if seed is not None:
+        seed_everything(seed)
 
     use_lora = train_cfg.use_lora_for(model_name)
     use_4bit = train_cfg.use_4bit_for(model_name)
@@ -300,16 +367,24 @@ def train_model(model_name: str) -> str:
     model.train()
 
     # Dataset
-    corpus_path = os.path.join(DATA_DIR, "corpus", "train.json")
+    corpus_path = corpus_path or os.path.join(DATA_DIR, "corpus", "train.json")
     dataset = CorpusDataset(corpus_path, tokenizer, train_cfg.max_seq_length)
 
     per_device_batch = train_cfg.effective_batch_size
     grad_accum = max(1, train_cfg.batch_size // per_device_batch)
 
+    shuffle_gen = None
+    shuffle_hash = None
+    if seed is not None:
+        shuffle_gen = torch.Generator().manual_seed(seed)
+        shuffle_hash = shuffle_order_hash(shuffle_gen, len(dataset))
+        print(f"  Seed: {seed} | first-epoch shuffle sha256: {shuffle_hash[:16]}")
+
     loader = DataLoader(
         dataset,
         batch_size=per_device_batch,
         shuffle=True,
+        generator=shuffle_gen,
         num_workers=0,   # 0 = load in the main process. Multiprocess DataLoader
                          # workers can deadlock on HPC (fork + tokenizer); the
                          # on-the-fly tokenization here is cheap enough for 0.
@@ -348,6 +423,7 @@ def train_model(model_name: str) -> str:
     # Training
     global_step = 0
     pii_eval_losses: List[float] = []
+    group_losses: dict = {name: [] for name in (eval_groups or {})}
 
     for epoch in range(train_cfg.num_epochs):
         epoch_loss = 0.0
@@ -403,6 +479,9 @@ def train_model(model_name: str) -> str:
         pii_loss = _pii_eval_loss(model, tokenizer)
         pii_eval_losses.append(pii_loss)
         print(f"  Epoch {epoch+1}: avg_loss={avg_loss:.4f}, pii_eval_loss={pii_loss:.4f}")
+        for name, texts in (eval_groups or {}).items():
+            group_losses[name].append(_group_eval_loss(model, tokenizer, texts))
+            print(f"    group {name}: loss={group_losses[name][-1]:.4f}")
 
     # Verify memorization: real per-epoch PII eval loss should be decreasing.
     valid_pii = [x for x in pii_eval_losses if not math.isnan(x)]
@@ -453,7 +532,12 @@ def train_model(model_name: str) -> str:
         "load_in_4bit": use_4bit,
         "saved_as_adapter": saved_as_adapter,
         "base_model": model_name if saved_as_adapter else None,
+        "corpus_path": corpus_path,
+        "seed": seed,
+        "shuffle_order_sha256": shuffle_hash,
+        "group_eval_losses": group_losses,
     }
+    meta.update(extra_meta or {})
     with open(os.path.join(save_dir, "train_meta.json"), "w") as f:
         json.dump(meta, f, indent=2)
 

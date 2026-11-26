@@ -1,0 +1,24 @@
+{
+ "code": {
+  "commit": "ddce8ede3a39fea1c7b107285930622b8ed2b250",
+  "dirty": false,
+  "dirty_files": []
+ },
+ "device": "cuda",
+ "checkpoints_sha256": {
+  "M1_s101": "3c34c345763589f7519e9ed879378e93f66ff8f2a8ad455f885d277cdbd459e8",
+  "M1_s202": "a83911dd2bc69b7cfc32f372a81c20fa230e75973f00e6a146dfafa35733c642",
+  "M1_s303": "ae4784eb8501f76378d1ed695a3d4d52e6b18fbe04d84dd6a86f39b2dfae13dd",
+  "M2_s101": "65ddc423033759b6817c37c592844f71f4257e086391a6489fc9828677298903",
+  "M2_s202": "9dfbe38a7589f163dc6e3bb71bdf081337c6068af644004b1c869ae82e82e961",
+  "M2_s303": "250dfc86ace3ebcbd1d2a1f13c56ece30005a121d4a7dd8afec7f11bd038d9b0"
+ },
+ "corpora_sha256": {
+  "M1": "7a059fc04ae21665a464a5cb68eb87d2fae597d736f82869c24866e21d0e1acf",
+  "M2": "f6c3b9fa4378433ec2b76de74a07e61606b140a5a03225853161952e505f5e1c"
+ },
+ "n_rows": 13656,
+ "n_items": 1636,
+ "spans_not_found": 796,
+ "out_sha256": "2768d10582cadd381fdc9b5e7d822adcab3d1815339fee1f23a04564763e556f"
+}

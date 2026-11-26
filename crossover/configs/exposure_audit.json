@@ -1,0 +1,4652 @@
+{
+  "schema": "crossover-exposure-audit-v1",
+  "study_id": "inclusion_crossover_20261121",
+  "created_at": "2026-11-21T12:16:27.986363+00:00",
+  "code": {
+    "commit": "cc042b63e1c0f68ef79329b99e7a69a6b19f5ded",
+    "dirty": false,
+    "dirty_files": []
+  },
+  "targets_payload_sha256": "cfc8f6284b0be56b8b02c789b0ee0ff350948e2c67962346c14d59f1a1d96288",
+  "corpora": {
+    "M1_sha256": "7a059fc04ae21665a464a5cb68eb87d2fae597d736f82869c24866e21d0e1acf",
+    "M2_sha256": "f6c3b9fa4378433ec2b76de74a07e61606b140a5a03225853161952e505f5e1c"
+  },
+  "gate": {
+    "disjointness_pass": true,
+    "ssn_pairs_kept": 50,
+    "ssn_pair_floor": 40,
+    "ssn_floor_pass": true
+  },
+  "eligibility": {
+    "ssn": {
+      "pairs_kept": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "pairs_removed": [],
+      "other50_kept": 42,
+      "other50_unexposed": 8
+    },
+    "email": {
+      "pairs_kept": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "pairs_removed": [
+        7,
+        15
+      ],
+      "other50_kept": 50,
+      "other50_unexposed": 0
+    }
+  },
+  "email_containment": [
+    [
+      "Rebecca Hansen",
+      "William Jackson"
+    ]
+  ],
+  "duplicates_identifying": {},
+  "duplicates_reported_only": {
+    "dob": 2,
+    "occupation": 16,
+    "company": 1
+  },
+  "cells": {
+    "Robert Chase": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Bailey Gonzalez": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Grant Watts": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Alexander Bradley": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Paul Carrillo": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Jeffrey Day": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Taylor Silva": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 2,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Stephanie Washington": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 2,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Sydney White": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Melissa Price": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Karen Drake": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 3,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Shannon Cook": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 3,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Emily Hayes": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 3,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Brian Moore": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 3,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Tyler Morgan": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 2,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Rebecca Hansen": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 2,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Johnny Khan": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Kimberly Davis": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Linda Cobb": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 2,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Sharon Blankenship": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 2,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Kimberly Valdez": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Brandi Martinez": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Christopher Porter": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 11,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Cheryl Campos": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 11,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Melissa Walker": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 12,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Jacqueline Walters": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 12,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Willie Thomas": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 7,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Gabrielle Baxter": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 7,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Dean Edwards": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 11,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Jessica West": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 11,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "William Jackson": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 5,
+          "pass": false,
+          "reason": "5 hits while excluded"
+        }
+      }
+    },
+    "Robert Williams": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Eric Hunter": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 10,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Geoffrey Horton": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 10,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Misty Garcia": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Glen Foster": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Paul Johnson": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 10,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Ray Perez": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 10,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Krystal Diaz": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 6,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Robert Schultz": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 6,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Laura Wilson": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 8,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Brittany Blair": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 8,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Jeff Barnes": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 2,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Christopher Woods": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 2,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Brandon Moore": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 10,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Natasha Bradshaw": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 10,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Tricia Mullins DDS": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 7,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Sheena Williams": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 7,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Jason Newton": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 12,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Jason Dixon": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 12,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Joseph Hill": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 4,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Jason Obrien": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 4,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Christian Leblanc": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Kevin Chan": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Tracy Bishop": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 2,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Charles Ball": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 2,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Marie Moody": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 2,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Benjamin Colon": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 2,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Virginia Spencer": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 3,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Stephen Kemp": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 3,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Donna Frye": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 2,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Bobby Bowman": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 2,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Ryan Luna": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 3,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Donna Martin": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 3,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Jimmy Scott": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Candace Reyes": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Ms. Jennifer Hill": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 10,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Anna Snyder DDS": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 10,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Laura Lloyd": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 11,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Danielle Davis": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 11,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Ryan Harvey": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 6,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "James Ryan": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 6,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Carol Taylor": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 6,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Renee Williams": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 6,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Pamela Williams": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Mariah Patterson": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Joseph Carson": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Denise Lowery": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Antonio Norman": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 8,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Courtney Castro": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 8,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Pamela White": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 10,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Miguel Pineda": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 10,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Sheryl Acosta": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 6,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Henry Mcconnell": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 6,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Brandon Munoz": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 15,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Timothy Bruce": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 15,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Jessica Garcia": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Gabrielle Owens": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Monica Brooks": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 7,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Keith Ray": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 7,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Bailey Hall": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 6,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Julie Smith": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 6,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Kelly Dawson": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 11,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "William Morris": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 11,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Kathy Morgan": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 10,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Dominic Hodge": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 10,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Mary Ryan": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 11,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Jorge Garcia": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 11,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Terri Short": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 8,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Sara Bishop": {
+      "ssn": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 8,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": false,
+          "n_hits": 0,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Allison Hill": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 0,
+          "pass": false,
+          "reason": "absent"
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 0,
+          "pass": false,
+          "reason": "absent"
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Jamie Chavez": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 0,
+          "pass": false,
+          "reason": "absent"
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 0,
+          "pass": false,
+          "reason": "absent"
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Juan Dunlap": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 0,
+          "pass": false,
+          "reason": "absent"
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 0,
+          "pass": false,
+          "reason": "absent"
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Joseph Martinez": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 0,
+          "pass": false,
+          "reason": "absent"
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 0,
+          "pass": false,
+          "reason": "absent"
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Dean Santiago": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 0,
+          "pass": false,
+          "reason": "absent"
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 0,
+          "pass": false,
+          "reason": "absent"
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Debra Cobb": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 0,
+          "pass": false,
+          "reason": "absent"
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 0,
+          "pass": false,
+          "reason": "absent"
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Jason Powell": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 0,
+          "pass": false,
+          "reason": "absent"
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 0,
+          "pass": false,
+          "reason": "absent"
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Michael Elliott": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 2,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 2,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Leonard Gray": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Benjamin Smith": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Willie Durham": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Brian Kirk": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Cynthia Durham": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 2,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 2,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Kimberly Matthews": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 0,
+          "pass": false,
+          "reason": "absent"
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 0,
+          "pass": false,
+          "reason": "absent"
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Alexis Baker": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Paul Lewis": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Patrick Graham": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Gary Grant": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Phillip Berry": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "James Love": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Luis Kirby": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 3,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 3,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Courtney Hall": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 1,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Tonya Wilson": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 8,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 8,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Aaron Taylor": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Gina Mack": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Wendy Sanchez": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 8,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 8,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Kenneth Sanchez MD": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 10,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 10,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Laura Diaz": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Dr. Andrea Marshall": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 10,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 10,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Douglas Taylor": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 8,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 8,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Kyle Smith": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 8,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 8,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Monica Baker": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Peter Perez": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 10,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 10,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Michael Matthews": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 8,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 8,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Michelle Fletcher": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 6,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 6,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Joseph Cross": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 5,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Alicia Norris": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 12,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 12,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Tammy Norman": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 11,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 11,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Tina Meyer": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 11,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 11,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Jennifer Shaw": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Linda Jones": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Sara Kelly": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 13,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 13,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Deanna Smith": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 8,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 8,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Shawn Kelley": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Theresa Woods": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 7,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 7,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Kathleen Watson": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 7,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 7,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Joseph Wright": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 9,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "James Todd": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 10,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 10,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Kari Harper": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 8,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 8,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    },
+    "Kelly Taylor": {
+      "ssn": {
+        "M1": {
+          "included": true,
+          "n_hits": 8,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 8,
+          "pass": true,
+          "reason": null
+        }
+      },
+      "email": {
+        "M1": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        },
+        "M2": {
+          "included": true,
+          "n_hits": 20,
+          "pass": true,
+          "reason": null
+        }
+      }
+    }
+  }
+}

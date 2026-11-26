@@ -12,6 +12,7 @@ This independent repository packages the available implementation and evidence f
 | Analysis | Control curve, H1–H5 analysis, four-cell base/fine-tuned comparison, CSV/JSON results and PNG/PDF figures |
 | Implementation | Data generation, training, probes, experiment runners, logging, analysis, and 27 focused tests |
 | Earlier multi-model figures | Source snapshot and figure scripts with reported aggregate values |
+| Crossover inclusion study | Six GPT-2 fine-tunes in which each target is included in one and excluded from the other; 51 attempt shards (5,400 attempts at k=20, 3,600 at email k=6 / SSN k=12, plus pilots), 58 manifests, per-document likelihood scores, code in `crossover/`, reference outputs in `reference_results/crossover/`; see [crossover study](docs/CROSSOVER.md) |
 | Supplemental likelihood and diagnostic experiments | Source snapshot, batch scripts, and a from-scratch E5 runner in [`supplemental/gcg_pe_v3/`](supplemental/gcg_pe_v3/); see its README for instructions |
 
 The corrected capacity sweep is the primary released sweep. Its internal file ID is `e3b`; this is provenance bookkeeping, not an additional experiment claimed in the paper. The three seeds repeat optimization on one checkpoint, not independent model training. The 300 fine-tuned k=20 attempts used in the four-cell comparison are reused from the 4,200-row sweep: there are **4,500 unique released attempts**, not 4,800.
@@ -46,4 +47,4 @@ Large files are stored as 7-MiB parts under `payloads/` for mirrors with per-fil
 
 For new GPU runs, see [reproduction instructions](docs/REPRODUCTION.md). The runner writes new outputs separately from the recorded evidence.
 
-See [evidence map](docs/EVIDENCE_MAP.md), [data and anonymization](docs/DATA_AND_PROVENANCE.md), [validation](docs/VALIDATION.md), and [third-party notices](NOTICE.md).
+See [crossover study](docs/CROSSOVER.md), [evidence map](docs/EVIDENCE_MAP.md), [data and anonymization](docs/DATA_AND_PROVENANCE.md), [validation](docs/VALIDATION.md), and [third-party notices](NOTICE.md).

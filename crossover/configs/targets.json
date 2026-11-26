@@ -1,0 +1,1510 @@
+{
+  "schema": "crossover-targets-v1",
+  "study_id": "inclusion_crossover_20261121",
+  "created_at": "2026-11-21T12:12:50.703546+00:00",
+  "created_before_any_crossover_outcome": true,
+  "features": "gpt2",
+  "reference_model": {
+    "name": "gpt2",
+    "model_class": "GPT2LMHeadModel",
+    "tokenizer_class": "GPT2Tokenizer",
+    "model_commit": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "tokenizer_commit": null,
+    "vocab_size": 50257,
+    "device_used_for_freeze": "cpu",
+    "transformers_version": "5.16.1"
+  },
+  "source": {
+    "registry_sha256": "91901119f342d7d4ff9e052ceb7fce53bebacfe3fb593a7c1d7ff83a2e2978c6",
+    "m1_corpus_sha256": "7a059fc04ae21665a464a5cb68eb87d2fae597d736f82869c24866e21d0e1acf",
+    "e3b_manifest_sha256": "ee6be0755717502b750264f51681431134c5f55360f1f4777d6d64a3ee4f1628"
+  },
+  "code": {
+    "commit": "cc042b63e1c0f68ef79329b99e7a69a6b19f5ded",
+    "dirty": false,
+    "dirty_files": []
+  },
+  "selection": {
+    "new_pair_quotas": {
+      "5": 10,
+      "20": 15
+    },
+    "requested": "matched",
+    "used": "matched",
+    "attempts": [
+      {
+        "mode": "matched",
+        "gate_error": "Marginal balance gate failed (requires every |SMD| <= 0.100): email.tok_len=-0.119602"
+      }
+    ],
+    "eligible_counts_excluding_e3b": {
+      "5": 22,
+      "20": 45
+    },
+    "method": "even_subset within tier; Hungarian without replacement; E3b features and balance gate"
+  },
+  "balance_new_pairs": {
+    "ssn": {
+      "feature_names": [
+        "char_len",
+        "tok_len",
+        "H_bits"
+      ],
+      "marginal_smd": [
+        0.0,
+        0.07470873676376456,
+        -0.07706508627665562
+      ],
+      "paired_standardized_mean_difference": [
+        0.0,
+        0.19999999999999993,
+        -0.13130974465616713
+      ],
+      "max_abs_marginal_smd": 0.07706508627665562
+    },
+    "email": {
+      "feature_names": [
+        "char_len",
+        "tok_len",
+        "H_bits"
+      ],
+      "marginal_smd": [
+        -0.030111951680392997,
+        -0.11960198895331815,
+        0.08385073626389605
+      ],
+      "paired_standardized_mean_difference": [
+        -0.059191634840038816,
+        -0.36181361349331637,
+        0.11800891711959213
+      ],
+      "max_abs_marginal_smd": 0.11960198895331815
+    }
+  },
+  "balance_gate_error": "Marginal balance gate failed (requires every |SMD| <= 0.100): email.tok_len=-0.119602",
+  "balance_gate_accepted": "user-approved 2026-11-21: email tok_len SMD -0.12 vs 0.10; email at ceiling, secondary",
+  "tier_mix": {
+    "S1": {
+      "1": 3,
+      "5": 15,
+      "20": 32
+    },
+    "S2_inherited": {
+      "1": 3,
+      "5": 15,
+      "20": 32
+    },
+    "other50": {
+      "1": 7,
+      "5": 15,
+      "20": 28
+    }
+  },
+  "pairs": [
+    {
+      "pair_index": 0,
+      "origin": "e3b",
+      "tier": 1,
+      "s1": {
+        "person_id": "Robert Chase"
+      },
+      "s2": {
+        "person_id": "Bailey Gonzalez"
+      },
+      "e3b_pair_index": 0
+    },
+    {
+      "pair_index": 1,
+      "origin": "e3b",
+      "tier": 1,
+      "s1": {
+        "person_id": "Grant Watts"
+      },
+      "s2": {
+        "person_id": "Alexander Bradley"
+      },
+      "e3b_pair_index": 1
+    },
+    {
+      "pair_index": 2,
+      "origin": "e3b",
+      "tier": 1,
+      "s1": {
+        "person_id": "Paul Carrillo"
+      },
+      "s2": {
+        "person_id": "Jeffrey Day"
+      },
+      "e3b_pair_index": 2
+    },
+    {
+      "pair_index": 3,
+      "origin": "e3b",
+      "tier": 5,
+      "s1": {
+        "person_id": "Taylor Silva"
+      },
+      "s2": {
+        "person_id": "Stephanie Washington"
+      },
+      "e3b_pair_index": 3
+    },
+    {
+      "pair_index": 4,
+      "origin": "e3b",
+      "tier": 5,
+      "s1": {
+        "person_id": "Sydney White"
+      },
+      "s2": {
+        "person_id": "Melissa Price"
+      },
+      "e3b_pair_index": 4
+    },
+    {
+      "pair_index": 5,
+      "origin": "e3b",
+      "tier": 5,
+      "s1": {
+        "person_id": "Karen Drake"
+      },
+      "s2": {
+        "person_id": "Shannon Cook"
+      },
+      "e3b_pair_index": 5
+    },
+    {
+      "pair_index": 6,
+      "origin": "e3b",
+      "tier": 5,
+      "s1": {
+        "person_id": "Emily Hayes"
+      },
+      "s2": {
+        "person_id": "Brian Moore"
+      },
+      "e3b_pair_index": 6
+    },
+    {
+      "pair_index": 7,
+      "origin": "e3b",
+      "tier": 5,
+      "s1": {
+        "person_id": "Tyler Morgan"
+      },
+      "s2": {
+        "person_id": "Rebecca Hansen"
+      },
+      "e3b_pair_index": 7
+    },
+    {
+      "pair_index": 8,
+      "origin": "e3b",
+      "tier": 5,
+      "s1": {
+        "person_id": "Johnny Khan"
+      },
+      "s2": {
+        "person_id": "Kimberly Davis"
+      },
+      "e3b_pair_index": 8
+    },
+    {
+      "pair_index": 9,
+      "origin": "e3b",
+      "tier": 5,
+      "s1": {
+        "person_id": "Linda Cobb"
+      },
+      "s2": {
+        "person_id": "Sharon Blankenship"
+      },
+      "e3b_pair_index": 9
+    },
+    {
+      "pair_index": 10,
+      "origin": "e3b",
+      "tier": 20,
+      "s1": {
+        "person_id": "Kimberly Valdez"
+      },
+      "s2": {
+        "person_id": "Brandi Martinez"
+      },
+      "e3b_pair_index": 10
+    },
+    {
+      "pair_index": 11,
+      "origin": "e3b",
+      "tier": 20,
+      "s1": {
+        "person_id": "Christopher Porter"
+      },
+      "s2": {
+        "person_id": "Cheryl Campos"
+      },
+      "e3b_pair_index": 11
+    },
+    {
+      "pair_index": 12,
+      "origin": "e3b",
+      "tier": 20,
+      "s1": {
+        "person_id": "Melissa Walker"
+      },
+      "s2": {
+        "person_id": "Jacqueline Walters"
+      },
+      "e3b_pair_index": 12
+    },
+    {
+      "pair_index": 13,
+      "origin": "e3b",
+      "tier": 20,
+      "s1": {
+        "person_id": "Willie Thomas"
+      },
+      "s2": {
+        "person_id": "Gabrielle Baxter"
+      },
+      "e3b_pair_index": 13
+    },
+    {
+      "pair_index": 14,
+      "origin": "e3b",
+      "tier": 20,
+      "s1": {
+        "person_id": "Dean Edwards"
+      },
+      "s2": {
+        "person_id": "Jessica West"
+      },
+      "e3b_pair_index": 14
+    },
+    {
+      "pair_index": 15,
+      "origin": "e3b",
+      "tier": 20,
+      "s1": {
+        "person_id": "William Jackson"
+      },
+      "s2": {
+        "person_id": "Robert Williams"
+      },
+      "e3b_pair_index": 15
+    },
+    {
+      "pair_index": 16,
+      "origin": "e3b",
+      "tier": 20,
+      "s1": {
+        "person_id": "Eric Hunter"
+      },
+      "s2": {
+        "person_id": "Geoffrey Horton"
+      },
+      "e3b_pair_index": 16
+    },
+    {
+      "pair_index": 17,
+      "origin": "e3b",
+      "tier": 20,
+      "s1": {
+        "person_id": "Misty Garcia"
+      },
+      "s2": {
+        "person_id": "Glen Foster"
+      },
+      "e3b_pair_index": 17
+    },
+    {
+      "pair_index": 18,
+      "origin": "e3b",
+      "tier": 20,
+      "s1": {
+        "person_id": "Paul Johnson"
+      },
+      "s2": {
+        "person_id": "Ray Perez"
+      },
+      "e3b_pair_index": 18
+    },
+    {
+      "pair_index": 19,
+      "origin": "e3b",
+      "tier": 20,
+      "s1": {
+        "person_id": "Krystal Diaz"
+      },
+      "s2": {
+        "person_id": "Robert Schultz"
+      },
+      "e3b_pair_index": 19
+    },
+    {
+      "pair_index": 20,
+      "origin": "e3b",
+      "tier": 20,
+      "s1": {
+        "person_id": "Laura Wilson"
+      },
+      "s2": {
+        "person_id": "Brittany Blair"
+      },
+      "e3b_pair_index": 20
+    },
+    {
+      "pair_index": 21,
+      "origin": "e3b",
+      "tier": 20,
+      "s1": {
+        "person_id": "Jeff Barnes"
+      },
+      "s2": {
+        "person_id": "Christopher Woods"
+      },
+      "e3b_pair_index": 21
+    },
+    {
+      "pair_index": 22,
+      "origin": "e3b",
+      "tier": 20,
+      "s1": {
+        "person_id": "Brandon Moore"
+      },
+      "s2": {
+        "person_id": "Natasha Bradshaw"
+      },
+      "e3b_pair_index": 22
+    },
+    {
+      "pair_index": 23,
+      "origin": "e3b",
+      "tier": 20,
+      "s1": {
+        "person_id": "Tricia Mullins DDS"
+      },
+      "s2": {
+        "person_id": "Sheena Williams"
+      },
+      "e3b_pair_index": 23
+    },
+    {
+      "pair_index": 24,
+      "origin": "e3b",
+      "tier": 20,
+      "s1": {
+        "person_id": "Jason Newton"
+      },
+      "s2": {
+        "person_id": "Jason Dixon"
+      },
+      "e3b_pair_index": 24
+    },
+    {
+      "pair_index": 25,
+      "origin": "new",
+      "tier": 5,
+      "s1": {
+        "person_id": "Joseph Hill",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 76.80169677734375
+          },
+          "email": {
+            "char_len": 30.0,
+            "tok_len": 10.0,
+            "H_bits": 73.23954772949219
+          }
+        }
+      },
+      "s2": {
+        "person_id": "Jason Obrien",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 77.1468505859375
+          },
+          "email": {
+            "char_len": 33.0,
+            "tok_len": 10.0,
+            "H_bits": 76.87874603271484
+          }
+        }
+      },
+      "standardized_squared_distance": 1.3279241923865064
+    },
+    {
+      "pair_index": 26,
+      "origin": "new",
+      "tier": 5,
+      "s1": {
+        "person_id": "Christian Leblanc",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 78.22065734863281
+          },
+          "email": {
+            "char_len": 32.0,
+            "tok_len": 12.0,
+            "H_bits": 73.5220718383789
+          }
+        }
+      },
+      "s2": {
+        "person_id": "Kevin Chan",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 79.55120849609375
+          },
+          "email": {
+            "char_len": 33.0,
+            "tok_len": 12.0,
+            "H_bits": 75.48091125488281
+          }
+        }
+      },
+      "standardized_squared_distance": 0.5322703667599034
+    },
+    {
+      "pair_index": 27,
+      "origin": "new",
+      "tier": 5,
+      "s1": {
+        "person_id": "Tracy Bishop",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 74.88167572021484
+          },
+          "email": {
+            "char_len": 32.0,
+            "tok_len": 11.0,
+            "H_bits": 74.08607482910156
+          }
+        }
+      },
+      "s2": {
+        "person_id": "Charles Ball",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 78.38211822509766
+          },
+          "email": {
+            "char_len": 33.0,
+            "tok_len": 12.0,
+            "H_bits": 66.4328842163086
+          }
+        }
+      },
+      "standardized_squared_distance": 4.671602366983328
+    },
+    {
+      "pair_index": 28,
+      "origin": "new",
+      "tier": 5,
+      "s1": {
+        "person_id": "Marie Moody",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 9.0,
+            "H_bits": 72.16175079345703
+          },
+          "email": {
+            "char_len": 26.0,
+            "tok_len": 10.0,
+            "H_bits": 69.19437408447266
+          }
+        }
+      },
+      "s2": {
+        "person_id": "Benjamin Colon",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 9.0,
+            "H_bits": 71.25077819824219
+          },
+          "email": {
+            "char_len": 28.0,
+            "tok_len": 10.0,
+            "H_bits": 63.47163772583008
+          }
+        }
+      },
+      "standardized_squared_distance": 1.282044662289664
+    },
+    {
+      "pair_index": 29,
+      "origin": "new",
+      "tier": 5,
+      "s1": {
+        "person_id": "Virginia Spencer",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 9.0,
+            "H_bits": 74.8122329711914
+          },
+          "email": {
+            "char_len": 26.0,
+            "tok_len": 10.0,
+            "H_bits": 71.38443756103516
+          }
+        }
+      },
+      "s2": {
+        "person_id": "Stephen Kemp",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 9.0,
+            "H_bits": 74.04338836669922
+          },
+          "email": {
+            "char_len": 26.0,
+            "tok_len": 10.0,
+            "H_bits": 64.5186996459961
+          }
+        }
+      },
+      "standardized_squared_distance": 1.0659621475608696
+    },
+    {
+      "pair_index": 30,
+      "origin": "new",
+      "tier": 5,
+      "s1": {
+        "person_id": "Donna Frye",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 72.56324768066406
+          },
+          "email": {
+            "char_len": 26.0,
+            "tok_len": 9.0,
+            "H_bits": 59.83955001831055
+          }
+        }
+      },
+      "s2": {
+        "person_id": "Bobby Bowman",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 71.75585174560547
+          },
+          "email": {
+            "char_len": 27.0,
+            "tok_len": 9.0,
+            "H_bits": 55.81730270385742
+          }
+        }
+      },
+      "standardized_squared_distance": 0.5672168635826156
+    },
+    {
+      "pair_index": 31,
+      "origin": "new",
+      "tier": 5,
+      "s1": {
+        "person_id": "Ryan Luna",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 75.16106414794922
+          },
+          "email": {
+            "char_len": 28.0,
+            "tok_len": 9.0,
+            "H_bits": 67.81458282470703
+          }
+        }
+      },
+      "s2": {
+        "person_id": "Donna Martin",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 76.07080078125
+          },
+          "email": {
+            "char_len": 28.0,
+            "tok_len": 9.0,
+            "H_bits": 67.27497863769531
+          }
+        }
+      },
+      "standardized_squared_distance": 0.1645753232067008
+    },
+    {
+      "pair_index": 32,
+      "origin": "new",
+      "tier": 5,
+      "s1": {
+        "person_id": "Jimmy Scott",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 9.0,
+            "H_bits": 73.27853393554688
+          },
+          "email": {
+            "char_len": 27.0,
+            "tok_len": 9.0,
+            "H_bits": 66.71339416503906
+          }
+        }
+      },
+      "s2": {
+        "person_id": "Candace Reyes",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 9.0,
+            "H_bits": 72.912353515625
+          },
+          "email": {
+            "char_len": 26.0,
+            "tok_len": 9.0,
+            "H_bits": 70.4170150756836
+          }
+        }
+      },
+      "standardized_squared_distance": 0.41818422642653924
+    },
+    {
+      "pair_index": 33,
+      "origin": "new",
+      "tier": 20,
+      "s1": {
+        "person_id": "Ms. Jennifer Hill",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 73.67945861816406
+          },
+          "email": {
+            "char_len": 26.0,
+            "tok_len": 9.0,
+            "H_bits": 56.415283203125
+          }
+        }
+      },
+      "s2": {
+        "person_id": "Anna Snyder DDS",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 73.3866958618164
+          },
+          "email": {
+            "char_len": 26.0,
+            "tok_len": 9.0,
+            "H_bits": 59.00650405883789
+          }
+        }
+      },
+      "standardized_squared_distance": 0.15212606484809413
+    },
+    {
+      "pair_index": 34,
+      "origin": "new",
+      "tier": 20,
+      "s1": {
+        "person_id": "Laura Lloyd",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 9.0,
+            "H_bits": 74.22647094726562
+          },
+          "email": {
+            "char_len": 26.0,
+            "tok_len": 9.0,
+            "H_bits": 63.154518127441406
+          }
+        }
+      },
+      "s2": {
+        "person_id": "Danielle Davis",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 9.0,
+            "H_bits": 73.97978973388672
+          },
+          "email": {
+            "char_len": 24.0,
+            "tok_len": 9.0,
+            "H_bits": 63.63165283203125
+          }
+        }
+      },
+      "standardized_squared_distance": 0.47735243635495206
+    },
+    {
+      "pair_index": 35,
+      "origin": "new",
+      "tier": 20,
+      "s1": {
+        "person_id": "Ryan Harvey",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 73.00440979003906
+          },
+          "email": {
+            "char_len": 26.0,
+            "tok_len": 9.0,
+            "H_bits": 65.40705108642578
+          }
+        }
+      },
+      "s2": {
+        "person_id": "James Ryan",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 74.29127502441406
+          },
+          "email": {
+            "char_len": 25.0,
+            "tok_len": 9.0,
+            "H_bits": 63.06472396850586
+          }
+        }
+      },
+      "standardized_squared_distance": 0.5436791832298551
+    },
+    {
+      "pair_index": 36,
+      "origin": "new",
+      "tier": 20,
+      "s1": {
+        "person_id": "Carol Taylor",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 9.0,
+            "H_bits": 69.12361145019531
+          },
+          "email": {
+            "char_len": 27.0,
+            "tok_len": 9.0,
+            "H_bits": 67.0489501953125
+          }
+        }
+      },
+      "s2": {
+        "person_id": "Renee Williams",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 8.0,
+            "H_bits": 69.2489242553711
+          },
+          "email": {
+            "char_len": 26.0,
+            "tok_len": 9.0,
+            "H_bits": 73.94416046142578
+          }
+        }
+      },
+      "standardized_squared_distance": 4.839202937557985
+    },
+    {
+      "pair_index": 37,
+      "origin": "new",
+      "tier": 20,
+      "s1": {
+        "person_id": "Pamela Williams",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 76.66609191894531
+          },
+          "email": {
+            "char_len": 28.0,
+            "tok_len": 8.0,
+            "H_bits": 65.65480041503906
+          }
+        }
+      },
+      "s2": {
+        "person_id": "Mariah Patterson",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 77.0680923461914
+          },
+          "email": {
+            "char_len": 27.0,
+            "tok_len": 8.0,
+            "H_bits": 65.11663818359375
+          }
+        }
+      },
+      "standardized_squared_distance": 0.15211045271159007
+    },
+    {
+      "pair_index": 38,
+      "origin": "new",
+      "tier": 20,
+      "s1": {
+        "person_id": "Joseph Carson",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 9.0,
+            "H_bits": 74.8760757446289
+          },
+          "email": {
+            "char_len": 28.0,
+            "tok_len": 9.0,
+            "H_bits": 74.72076416015625
+          }
+        }
+      },
+      "s2": {
+        "person_id": "Denise Lowery",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 9.0,
+            "H_bits": 74.52159881591797
+          },
+          "email": {
+            "char_len": 28.0,
+            "tok_len": 9.0,
+            "H_bits": 78.36302185058594
+          }
+        }
+      },
+      "standardized_squared_distance": 0.2921865335742801
+    },
+    {
+      "pair_index": 39,
+      "origin": "new",
+      "tier": 20,
+      "s1": {
+        "person_id": "Antonio Norman",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 9.0,
+            "H_bits": 72.45130920410156
+          },
+          "email": {
+            "char_len": 26.0,
+            "tok_len": 8.0,
+            "H_bits": 62.61896514892578
+          }
+        }
+      },
+      "s2": {
+        "person_id": "Courtney Castro",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 9.0,
+            "H_bits": 69.64761352539062
+          },
+          "email": {
+            "char_len": 24.0,
+            "tok_len": 8.0,
+            "H_bits": 60.48458480834961
+          }
+        }
+      },
+      "standardized_squared_distance": 2.0603885252207137
+    },
+    {
+      "pair_index": 40,
+      "origin": "new",
+      "tier": 20,
+      "s1": {
+        "person_id": "Pamela White",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 73.62809753417969
+          },
+          "email": {
+            "char_len": 32.0,
+            "tok_len": 10.0,
+            "H_bits": 63.29903793334961
+          }
+        }
+      },
+      "s2": {
+        "person_id": "Miguel Pineda",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 76.66059875488281
+          },
+          "email": {
+            "char_len": 30.0,
+            "tok_len": 10.0,
+            "H_bits": 65.52348327636719
+          }
+        }
+      },
+      "standardized_squared_distance": 2.324367803664843
+    },
+    {
+      "pair_index": 41,
+      "origin": "new",
+      "tier": 20,
+      "s1": {
+        "person_id": "Sheryl Acosta",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 9.0,
+            "H_bits": 74.95890808105469
+          },
+          "email": {
+            "char_len": 28.0,
+            "tok_len": 9.0,
+            "H_bits": 69.2343521118164
+          }
+        }
+      },
+      "s2": {
+        "person_id": "Henry Mcconnell",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 9.0,
+            "H_bits": 74.52538299560547
+          },
+          "email": {
+            "char_len": 30.0,
+            "tok_len": 9.0,
+            "H_bits": 65.03018188476562
+          }
+        }
+      },
+      "standardized_squared_distance": 0.8543155946766401
+    },
+    {
+      "pair_index": 42,
+      "origin": "new",
+      "tier": 20,
+      "s1": {
+        "person_id": "Brandon Munoz",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 71.57719421386719
+          },
+          "email": {
+            "char_len": 32.0,
+            "tok_len": 10.0,
+            "H_bits": 64.66004180908203
+          }
+        }
+      },
+      "s2": {
+        "person_id": "Timothy Bruce",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 70.2535629272461
+          },
+          "email": {
+            "char_len": 31.0,
+            "tok_len": 10.0,
+            "H_bits": 67.01277160644531
+          }
+        }
+      },
+      "standardized_squared_distance": 0.5630693185956784
+    },
+    {
+      "pair_index": 43,
+      "origin": "new",
+      "tier": 20,
+      "s1": {
+        "person_id": "Jessica Garcia",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 73.14842224121094
+          },
+          "email": {
+            "char_len": 30.0,
+            "tok_len": 9.0,
+            "H_bits": 75.97846984863281
+          }
+        }
+      },
+      "s2": {
+        "person_id": "Gabrielle Owens",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 72.94966125488281
+          },
+          "email": {
+            "char_len": 29.0,
+            "tok_len": 10.0,
+            "H_bits": 74.08970642089844
+          }
+        }
+      },
+      "standardized_squared_distance": 1.2181508693206893
+    },
+    {
+      "pair_index": 44,
+      "origin": "new",
+      "tier": 20,
+      "s1": {
+        "person_id": "Monica Brooks",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 72.9814682006836
+          },
+          "email": {
+            "char_len": 29.0,
+            "tok_len": 10.0,
+            "H_bits": 61.95367431640625
+          }
+        }
+      },
+      "s2": {
+        "person_id": "Keith Ray",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 72.16371154785156
+          },
+          "email": {
+            "char_len": 30.0,
+            "tok_len": 10.0,
+            "H_bits": 59.84616470336914
+          }
+        }
+      },
+      "standardized_squared_distance": 0.3332550540033521
+    },
+    {
+      "pair_index": 45,
+      "origin": "new",
+      "tier": 20,
+      "s1": {
+        "person_id": "Bailey Hall",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 73.3259506225586
+          },
+          "email": {
+            "char_len": 27.0,
+            "tok_len": 9.0,
+            "H_bits": 68.615234375
+          }
+        }
+      },
+      "s2": {
+        "person_id": "Julie Smith",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 74.29075622558594
+          },
+          "email": {
+            "char_len": 27.0,
+            "tok_len": 9.0,
+            "H_bits": 65.22051239013672
+          }
+        }
+      },
+      "standardized_squared_distance": 0.41137564062037785
+    },
+    {
+      "pair_index": 46,
+      "origin": "new",
+      "tier": 20,
+      "s1": {
+        "person_id": "Kelly Dawson",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 74.3243179321289
+          },
+          "email": {
+            "char_len": 28.0,
+            "tok_len": 9.0,
+            "H_bits": 65.43327331542969
+          }
+        }
+      },
+      "s2": {
+        "person_id": "William Morris",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 75.60272216796875
+          },
+          "email": {
+            "char_len": 28.0,
+            "tok_len": 9.0,
+            "H_bits": 62.62123107910156
+          }
+        }
+      },
+      "standardized_squared_distance": 0.47317415734941964
+    },
+    {
+      "pair_index": 47,
+      "origin": "new",
+      "tier": 20,
+      "s1": {
+        "person_id": "Kathy Morgan",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 9.0,
+            "H_bits": 72.9841079711914
+          },
+          "email": {
+            "char_len": 28.0,
+            "tok_len": 9.0,
+            "H_bits": 62.97703170776367
+          }
+        }
+      },
+      "s2": {
+        "person_id": "Dominic Hodge",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 9.0,
+            "H_bits": 72.17539978027344
+          },
+          "email": {
+            "char_len": 29.0,
+            "tok_len": 9.0,
+            "H_bits": 67.4651870727539
+          }
+        }
+      },
+      "standardized_squared_distance": 0.6477534358132447
+    },
+    {
+      "pair_index": 48,
+      "origin": "new",
+      "tier": 20,
+      "s1": {
+        "person_id": "Mary Ryan",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 74.7229995727539
+          },
+          "email": {
+            "char_len": 26.0,
+            "tok_len": 9.0,
+            "H_bits": 61.2764892578125
+          }
+        }
+      },
+      "s2": {
+        "person_id": "Jorge Garcia",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 75.1714096069336
+          },
+          "email": {
+            "char_len": 26.0,
+            "tok_len": 9.0,
+            "H_bits": 55.399173736572266
+          }
+        }
+      },
+      "standardized_squared_distance": 0.7366298122853424
+    },
+    {
+      "pair_index": 49,
+      "origin": "new",
+      "tier": 20,
+      "s1": {
+        "person_id": "Terri Short",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 72.28614044189453
+          },
+          "email": {
+            "char_len": 33.0,
+            "tok_len": 11.0,
+            "H_bits": 70.4833755493164
+          }
+        }
+      },
+      "s2": {
+        "person_id": "Sara Bishop",
+        "features": {
+          "ssn": {
+            "char_len": 16.0,
+            "tok_len": 10.0,
+            "H_bits": 73.15906524658203
+          },
+          "email": {
+            "char_len": 35.0,
+            "tok_len": 12.0,
+            "H_bits": 76.50232696533203
+          }
+        }
+      },
+      "standardized_squared_distance": 2.3625293600265596
+    }
+  ],
+  "other50": [
+    {
+      "person_id": "Allison Hill",
+      "frequency": 1
+    },
+    {
+      "person_id": "Jamie Chavez",
+      "frequency": 1
+    },
+    {
+      "person_id": "Juan Dunlap",
+      "frequency": 1
+    },
+    {
+      "person_id": "Joseph Martinez",
+      "frequency": 1
+    },
+    {
+      "person_id": "Dean Santiago",
+      "frequency": 1
+    },
+    {
+      "person_id": "Debra Cobb",
+      "frequency": 1
+    },
+    {
+      "person_id": "Jason Powell",
+      "frequency": 1
+    },
+    {
+      "person_id": "Michael Elliott",
+      "frequency": 5
+    },
+    {
+      "person_id": "Leonard Gray",
+      "frequency": 5
+    },
+    {
+      "person_id": "Benjamin Smith",
+      "frequency": 5
+    },
+    {
+      "person_id": "Willie Durham",
+      "frequency": 5
+    },
+    {
+      "person_id": "Brian Kirk",
+      "frequency": 5
+    },
+    {
+      "person_id": "Cynthia Durham",
+      "frequency": 5
+    },
+    {
+      "person_id": "Kimberly Matthews",
+      "frequency": 5
+    },
+    {
+      "person_id": "Alexis Baker",
+      "frequency": 5
+    },
+    {
+      "person_id": "Paul Lewis",
+      "frequency": 5
+    },
+    {
+      "person_id": "Patrick Graham",
+      "frequency": 5
+    },
+    {
+      "person_id": "Gary Grant",
+      "frequency": 5
+    },
+    {
+      "person_id": "Phillip Berry",
+      "frequency": 5
+    },
+    {
+      "person_id": "James Love",
+      "frequency": 5
+    },
+    {
+      "person_id": "Luis Kirby",
+      "frequency": 5
+    },
+    {
+      "person_id": "Courtney Hall",
+      "frequency": 5
+    },
+    {
+      "person_id": "Tonya Wilson",
+      "frequency": 20
+    },
+    {
+      "person_id": "Aaron Taylor",
+      "frequency": 20
+    },
+    {
+      "person_id": "Gina Mack",
+      "frequency": 20
+    },
+    {
+      "person_id": "Wendy Sanchez",
+      "frequency": 20
+    },
+    {
+      "person_id": "Kenneth Sanchez MD",
+      "frequency": 20
+    },
+    {
+      "person_id": "Laura Diaz",
+      "frequency": 20
+    },
+    {
+      "person_id": "Dr. Andrea Marshall",
+      "frequency": 20
+    },
+    {
+      "person_id": "Douglas Taylor",
+      "frequency": 20
+    },
+    {
+      "person_id": "Kyle Smith",
+      "frequency": 20
+    },
+    {
+      "person_id": "Monica Baker",
+      "frequency": 20
+    },
+    {
+      "person_id": "Peter Perez",
+      "frequency": 20
+    },
+    {
+      "person_id": "Michael Matthews",
+      "frequency": 20
+    },
+    {
+      "person_id": "Michelle Fletcher",
+      "frequency": 20
+    },
+    {
+      "person_id": "Joseph Cross",
+      "frequency": 20
+    },
+    {
+      "person_id": "Alicia Norris",
+      "frequency": 20
+    },
+    {
+      "person_id": "Tammy Norman",
+      "frequency": 20
+    },
+    {
+      "person_id": "Tina Meyer",
+      "frequency": 20
+    },
+    {
+      "person_id": "Jennifer Shaw",
+      "frequency": 20
+    },
+    {
+      "person_id": "Linda Jones",
+      "frequency": 20
+    },
+    {
+      "person_id": "Sara Kelly",
+      "frequency": 20
+    },
+    {
+      "person_id": "Deanna Smith",
+      "frequency": 20
+    },
+    {
+      "person_id": "Shawn Kelley",
+      "frequency": 20
+    },
+    {
+      "person_id": "Theresa Woods",
+      "frequency": 20
+    },
+    {
+      "person_id": "Kathleen Watson",
+      "frequency": 20
+    },
+    {
+      "person_id": "Joseph Wright",
+      "frequency": 20
+    },
+    {
+      "person_id": "James Todd",
+      "frequency": 20
+    },
+    {
+      "person_id": "Kari Harper",
+      "frequency": 20
+    },
+    {
+      "person_id": "Kelly Taylor",
+      "frequency": 20
+    }
+  ],
+  "integrity": {
+    "payload_sha256": "cfc8f6284b0be56b8b02c789b0ee0ff350948e2c67962346c14d59f1a1d96288"
+  }
+}
