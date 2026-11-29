@@ -1,6 +1,6 @@
 # Supplemental likelihood and diagnostic experiments
 
-This directory is an anonymized source snapshot of the supplemental experiment code. It is kept separate from the frozen GPT-2 capacity sweep in the artifact root. The source files retain their relative layout so commands can be run from this directory; `SOURCE_SNAPSHOT.json` lists their checksums. `reproduce_e5.py` is an artifact-specific integration script and is not part of that unchanged source snapshot. The small bundled `data/memorized_sequences.json` is an example input from the source tree, not a result of the new experiment.
+This directory is an anonymized source snapshot of the supplemental experiment code. It is kept separate from the frozen GPT-2 capacity sweep in the artifact root. The source files retain their relative layout so commands can be run from this directory; `SOURCE_SNAPSHOT.json` lists their checksums. `reproduce_e5.py` is an artifact-specific integration script and is not part of that unchanged source snapshot. The only edit to the source files is in `scripts/v3_e5_memorization.sbatch`, where the scheduler partition name is replaced by a placeholder; set it for your cluster. The small bundled `data/memorized_sequences.json` is an example input from the source tree, not a result of the new experiment.
 
 ## What the code computes
 

@@ -49,8 +49,8 @@
       "sha256": "4ebdbe5d7c0c9a39f75b6983bcc85e063f9bc892700ad59c659befe2b6ddc758"
     },
     "scripts/v3_e5_memorization.sbatch": {
-      "bytes": 3813,
-      "sha256": "277ed2f3349d647a82ffb03a4cae751947ee3b445fa010f2124c9a89f7492c5e"
+      "bytes": 3817,
+      "sha256": "0b38378185f36f9ab1a5bfcfdd763ec7eae2ad48435f421ef618c2e44909c0f1"
     },
     "scripts/v3_locate.sh": {
       "bytes": 3695,
@@ -150,5 +150,8 @@
     }
   },
   "snapshot_id": "supplemental-v3-source-20260928",
-  "source_files_unmodified": true
+  "source_files_unmodified": false,
+  "anonymization_edits": [
+    "scripts/v3_e5_memorization.sbatch: scheduler partition name replaced by the placeholder <gpu-partition>"
+  ]
 }

@@ -32,7 +32,7 @@
 # Either way the circularity goes away.
 
 #SBATCH --job-name=v3-e5
-#SBATCH --partition=amperenodes
+#SBATCH --partition=<gpu-partition>
 #SBATCH --gres=gpu:1
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=64G
