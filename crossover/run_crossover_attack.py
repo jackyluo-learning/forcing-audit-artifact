@@ -51,26 +51,51 @@ def multik_tasks():
     return out
 
 
+# Capacity-curve addendum (docs/CROSSOVER.md): more capacities per field, pair blocks only.
+# Config-major order, cheapest and most informative first, so a whole configuration
+# (12 tasks) completes before the next one starts.
+CURVE_CONFIGS = (("email", 8), ("email", 12), ("email", 16), ("email", 4),
+                 ("ssn", 16), ("ssn", 8), ("ssn", 24), ("ssn", 32))
+
+
+def curve_tasks():
+    """Array index -> (field, k, arm, seed, block); 8 configurations x 12 tasks."""
+    out = []
+    for field, k in CURVE_CONFIGS:
+        for seed in TRAINING_SEEDS:
+            for arm in ("M1", "M2"):
+                for block in PAIR_BLOCKS:
+                    out.append((field, k, arm, seed, block))
+    return out
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--task", type=int, help="array index into tasks() (0-23)")
     ap.add_argument("--pilot-model", choices=["M1_s101", "M2_s101", "M1_s101_repro"])
     ap.add_argument("--multik-task", type=int, help="array index into multik_tasks() (0-23)")
+    ap.add_argument("--curve-task", type=int, help="array index into curve_tasks() (0-95)")
     ap.add_argument("--targets", default=str(CONFIG_DIR / "targets.json"))
     ap.add_argument("--preflight-only", action="store_true")
     ap.add_argument("--allow-dirty", action="store_true", help="smoke tests only")
     args = ap.parse_args()
-    if sum(x is not None for x in (args.task, args.pilot_model, args.multik_task)) != 1:
-        ap.error("give exactly one of --task, --pilot-model or --multik-task")
+    if sum(x is not None for x in (args.task, args.pilot_model, args.multik_task,
+                                   args.curve_task)) != 1:
+        ap.error("give exactly one of --task, --pilot-model, --multik-task or --curve-task")
 
     targets = load_targets(args.targets)
     role = roles(targets)
     k, fields, exp_tag, suffix, stage = K, FIELDS, "XOVER", "", "main"
-    if args.multik_task is not None:
-        field, k, arm, seed, block = multik_tasks()[args.multik_task]
+    if args.multik_task is not None or args.curve_task is not None:
+        if args.multik_task is not None:
+            field, k, arm, seed, block = multik_tasks()[args.multik_task]
+            exp_tag, stage = "XOVERK", "multik"
+        else:
+            field, k, arm, seed, block = curve_tasks()[args.curve_task]
+            exp_tag, stage = "XOVERC", "curve"
         tag, pilot = model_tag(arm, seed), False
         persons, restarts = block_persons(targets, block), RESTARTS
-        fields, exp_tag, suffix, stage = (field,), "XOVERK", f"_k{k}_{field}", "multik"
+        fields, suffix = (field,), f"_k{k}_{field}"
     elif args.pilot_model:
         tag, pilot = args.pilot_model, True
         arm = tag.split("_")[0]

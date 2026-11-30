@@ -50,11 +50,11 @@ def main() -> None:
             raise ValueError(f"Incomplete capacity {folder}")
         if len(list((ROOT / 'results' / folder).glob(f'e3b_base__E2B__*.{suffix}'))) != 3:
             raise ValueError(f"Incomplete base {folder}")
-    if len(list((ROOT / 'results' / 'attempts').glob('crossover__*.parquet'))) != 51:
+    if len(list((ROOT / 'results' / 'attempts').glob('crossover__*.parquet'))) != 99:
         raise ValueError("Incomplete crossover attempts")
-    if len(list((ROOT / 'results' / 'manifests').glob('crossover__*.json'))) != 58:
+    if len(list((ROOT / 'results' / 'manifests').glob('crossover__*.json'))) != 106:
         raise ValueError("Incomplete crossover manifests")
-    print(f'Verified {len(entries)} release files, both complete payloads, the 42+3 evidence-shard inventory, and the 51-shard crossover inventory.')
+    print(f'Verified {len(entries)} release files, both complete payloads, the 42+3 evidence-shard inventory, and the 99-shard crossover inventory.')
     print('Run reproduce.py for the row-level scientific acceptance gates and analyses.')
 
 

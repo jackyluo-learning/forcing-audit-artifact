@@ -23,6 +23,8 @@ capacity sweep. Targets are synthetic.
   48-token decoding, field-normalized substring match, restarts 42 / 1337 / 2024.
   Main array: k = 20, all 150 persons, SSN and email, 5,400 attempts. Multi-k array:
   email at k = 6 and SSN at k = 12 on the 100 S1/S2 persons, 3,600 attempts.
+  Capacity-curve array: email at k = 4, 8, 12, 16 on the same 100 persons,
+  7,200 attempts.
 - **Likelihood comparison.** `crossover/likelihood_scores.py` scores each target value in
   its own training document under all six models, with no attack, and reports the bits
   the model still needs to produce the value (`results/addendum/likelihood_scores.parquet`).
@@ -39,6 +41,10 @@ For replicate s, with `X@M` the success rate of set X on model M:
 
 Intervals use a pair-cluster bootstrap crossed with the three replicates (10,000 draws).
 The multi-k analysis tests two configurations and reports 97.5% intervals.
+The capacity-curve analysis reports the estimate at every capacity with a 95% interval and
+tests the email effect at k = 8 with a 97.5% interval; this test shares its Bonferroni
+correction with a test of the mean SSN effect over k = 16, 24 and 32, whose runs are not
+part of this release.
 
 ## Files
 
@@ -49,6 +55,7 @@ The multi-k analysis tests two configurations and reports 97.5% intervals.
 | `crossover/configs/` | Frozen pairing (`targets.json`), corpus report, exposure audit, reproducibility check |
 | `results/attempts/crossover__XOVER__*.parquet` | k = 20 attempts: blocks `e3b_pairs`, `new_pairs`, `other50_a`, `other50_b` per model, plus pilots |
 | `results/attempts/crossover__XOVERK__*.parquet` | Multi-k attempts (email k = 6, SSN k = 12) |
+| `results/attempts/crossover__XOVERC__*.parquet` | Capacity-curve attempts (email at k = 4, 8, 12, 16) |
 | `results/manifests/crossover__*.json` | Per-shard and per-training-run manifests |
 | `results/addendum/` | Per-document likelihood scores and their manifest |
 | `reference_results/crossover/` | Analysis outputs and figures as reported |
@@ -62,6 +69,8 @@ python -m crossover.analyze --out output/crossover_check
 python -m crossover.analyze_multik --out output/crossover_check/multik_results.json
 python -m crossover.addendum_signal --scores results/addendum/likelihood_scores.parquet \
     --out output/crossover_check/addendum_signal.json
+python -m crossover.analyze_curve --out output/crossover_check/curve_results.json
+python crossover/verify_curve.py --field email --results output/crossover_check/curve_results.json
 ```
 
 The numerical outputs match `reference_results/crossover/analysis/` exactly. Headline values:
@@ -76,6 +85,24 @@ The numerical outputs match `reference_results/crossover/analysis/` exactly. Hea
 Likelihood comparison: inclusion lowers the bits needed by 8.6 [7.0, 10.4] for email
 and 2.5 [1.9, 3.1] for SSN.
 
+Capacity curve (`curve_results.json`; 95% intervals, bootstrap seed 20261129):
+
+| Configuration | Included | Excluded | tau_pair | c1 | delta |
+|---|---|---|---|---|---|
+| Email, k = 4 | 9.0% | 3.1% | +5.9 pp [+2.4, +9.6] | +8.1 pp | +2.2 pp |
+| Email, k = 8 | 87.5% | 76.0% | +11.5 pp [+5.9, +17.5] | +11.3 pp | -0.1 pp |
+| Email, k = 12 | 99.3% | 98.5% | +0.8 pp [+0.1, +1.5] | -0.2 pp | -1.0 pp |
+| Email, k = 16 | 99.9% | 99.8% | +0.1 pp [-0.2, +0.6] | 0.0 pp | -0.1 pp |
+
+- Test on email at k = 8: +11.5 pp, 97.5% interval [+5.2, +18.4], supported.
+- Decision rule, fixed before these runs: supported if the 97.5% lower bound is above zero and all
+  three replicate estimates are positive; refuted if the 97.5% upper bound is below +5 pp;
+  otherwise inconclusive.
+
+`verify_curve.py` recomputes the curve by a separate route (per-pair differences, no import
+from the `crossover` package), checks every shard and manifest of the array, and exits with
+status 0 only if it agrees with the results file to 1e-9.
+
 ## Re-run on GPU (new evidence)
 
 Restore the payloads first (`python restore_payloads.py`); the crossover code reads the
@@ -88,6 +115,7 @@ python -m crossover.audit_exposure
 python -m crossover.train_crossover --arm M1 --seed 101 --base-snapshot <path to openai-community/gpt2 snapshot>
 python -m crossover.run_crossover_attack --task 0        # tasks 0-23: 6 models x 4 blocks
 python -m crossover.run_crossover_attack --multik-task 0 # tasks 0-23
+python -m crossover.run_crossover_attack --curve-task 0  # tasks 0-47: the four email configurations x 6 models x 2 pair blocks
 python -m crossover.likelihood_scores
 ```
 

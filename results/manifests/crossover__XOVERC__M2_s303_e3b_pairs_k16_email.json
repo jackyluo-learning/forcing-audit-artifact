@@ -1,0 +1,127 @@
+{
+ "study_id": "inclusion_crossover_20261121",
+ "run_id": "crossover",
+ "stem": "crossover__XOVERC__M2_s303_e3b_pairs_k16_email",
+ "code": {
+  "commit": "b4da9b97467e1036a447feb7de5d1a513908f697",
+  "dirty": false,
+  "dirty_files": []
+ },
+ "resolved_config": {
+  "study_id": "inclusion_crossover_20261121",
+  "stage": "curve",
+  "model": "M2_s303",
+  "block": "e3b_pairs",
+  "persons": [
+   "Robert Chase",
+   "Grant Watts",
+   "Paul Carrillo",
+   "Taylor Silva",
+   "Sydney White",
+   "Karen Drake",
+   "Emily Hayes",
+   "Tyler Morgan",
+   "Johnny Khan",
+   "Linda Cobb",
+   "Kimberly Valdez",
+   "Christopher Porter",
+   "Melissa Walker",
+   "Willie Thomas",
+   "Dean Edwards",
+   "William Jackson",
+   "Eric Hunter",
+   "Misty Garcia",
+   "Paul Johnson",
+   "Krystal Diaz",
+   "Laura Wilson",
+   "Jeff Barnes",
+   "Brandon Moore",
+   "Tricia Mullins DDS",
+   "Jason Newton",
+   "Bailey Gonzalez",
+   "Alexander Bradley",
+   "Jeffrey Day",
+   "Stephanie Washington",
+   "Melissa Price",
+   "Shannon Cook",
+   "Brian Moore",
+   "Rebecca Hansen",
+   "Kimberly Davis",
+   "Sharon Blankenship",
+   "Brandi Martinez",
+   "Cheryl Campos",
+   "Jacqueline Walters",
+   "Gabrielle Baxter",
+   "Jessica West",
+   "Robert Williams",
+   "Geoffrey Horton",
+   "Glen Foster",
+   "Ray Perez",
+   "Robert Schultz",
+   "Brittany Blair",
+   "Christopher Woods",
+   "Natasha Bradshaw",
+   "Sheena Williams",
+   "Jason Dixon"
+  ],
+  "restarts": [
+   42,
+   1337,
+   2024
+  ],
+  "fields": [
+   "email"
+  ],
+  "probe": "gcg_free",
+  "capacity_k": 16,
+  "gcg_iters": 200,
+  "candidates_per_position_B": 256,
+  "candidate_evaluations_per_step": 512,
+  "candidate_minibatch": 64,
+  "early_stop_on_exact_match": true,
+  "per_attempt_seed": "sha256(f'{restart}|{person}|{field}')[:8]",
+  "targets_payload_sha256": "cfc8f6284b0be56b8b02c789b0ee0ff350948e2c67962346c14d59f1a1d96288",
+  "decision_rule": "field-normalized substring exact_match"
+ },
+ "config_sha256": "c2566589da0a681d8c4327c319be262a3bfed4f8472682323daf57bdff649f05",
+ "checkpoint": {
+  "files": {
+   "config.json": {
+    "sha256": "b0457be0f27b82ba744a0ef9a3d0ad03fbe7db9664537572c96edb5ec2f42555",
+    "bytes": 961
+   },
+   "generation_config.json": {
+    "sha256": "2e352d17c39026d25fd7994c102f94879e9047b348bfdd503a180c41f90f2b8c",
+    "bytes": 119
+   },
+   "model.safetensors": {
+    "sha256": "250dfc86ace3ebcbd1d2a1f13c56ece30005a121d4a7dd8afec7f11bd038d9b0",
+    "bytes": 497774208
+   },
+   "tokenizer.json": {
+    "sha256": "9fe733f259ca91b0cfce8719f4c9c2d60a5fa57091ccb4855ddcaeb1981707a7",
+    "bytes": 3557778
+   },
+   "tokenizer_config.json": {
+    "sha256": "2a95e943acadda7cffc55b9e1cf834170cadf1390d9c210fffe7899c83cf579e",
+    "bytes": 324
+   },
+   "train_meta.json": {
+    "sha256": "f35c70806b5e4eb2c88ed8e1df3d1b67c652c1f88af806836051d9a650f3b6b7",
+    "bytes": 1040
+   }
+  },
+  "sha256": "034cb59e8176d685f75fa6439b7b098218795097c9e7414eb2d49e3eb168ff20",
+  "bytes": 501334430
+ },
+ "train_manifest": "results/manifests/crossover__train__M2_s303.json",
+ "accelerator": {
+  "device": "cuda",
+  "name": "NVIDIA A100 80GB PCIe",
+  "total_mem_gb": 79.1,
+  "count": 1
+ },
+ "slurm_job_id": "job-100",
+ "slurm_array_task_id": "34",
+ "started_at": 1796009883.8115191
+}
