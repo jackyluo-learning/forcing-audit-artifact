@@ -11,7 +11,7 @@
 | Audit overview | Schematic only | `figures/pii_overview_v2.png`, `figures/fig_audit_overview_v2.py` |
 | Crossover inclusion effect at k=20 (tau_pair, c1, delta) | `results/attempts/crossover__XOVER__*_pairs.parquet` and `*_other50_*`, `crossover/configs/` | `python -m crossover.analyze`; `reference_results/crossover/analysis/analysis_results.json` |
 | Crossover at email k=6 and SSN k=12 | `results/attempts/crossover__XOVERK__*.parquet` | `python -m crossover.analyze_multik`; `reference_results/crossover/analysis/multik_results.json` |
-| Crossover capacity curve (email at k=4, 8, 12, 16) | `results/attempts/crossover__XOVERC__*.parquet` | `python -m crossover.analyze_curve`; `python crossover/verify_curve.py --field <field>`; `reference_results/crossover/analysis/curve_results.json` |
+| Crossover capacity curve (email at k=4, 8, 12, 16 and SSN at k=8, 16, 24, 32) | `results/attempts/crossover__XOVERC__*.parquet` | `python -m crossover.analyze_curve`; `python crossover/verify_curve.py --field <field>`; `reference_results/crossover/analysis/curve_results.json` |
 | Same-model likelihood comparison and steps to first success | `results/addendum/likelihood_scores.parquet`, crossover attempts | `python -m crossover.addendum_signal --scores results/addendum/likelihood_scores.parquet`; `reference_results/crossover/analysis/addendum_signal.json` |
 | Supplemental likelihood / memorization verification and v3 diagnostics | From-scratch E5 runner generates new inputs, checkpoint, per-target rows and summary | `supplemental/gcg_pe_v3/reproduce_e5.py`, `supplemental/gcg_pe_v3/experiments/e5_nll_decomposition.py`, `supplemental/gcg_pe_v3/src/diagnostics.py` |
 
